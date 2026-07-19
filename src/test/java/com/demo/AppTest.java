@@ -7,6 +7,9 @@ public class AppTest {
     @Test
     void testAddition() {
         assertEquals(10,5+5);
+    }
+    @Test
+    void testAddition1() {
         assertEquals(10,5-5);
     }
 }
